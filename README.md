@@ -27,14 +27,53 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,fastapi,docker,git,aws,github" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,postgres,mongodb,redis,docker,kubernetes,aws,git,github" />
 </p>
 
+**LLM & Agentic AI**
 <p align="center">
-  <img src="https://img.shields.io/badge/Agentic%20AI-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
   <img src="https://img.shields.io/badge/RAG-4285F4?style=flat-square" />
+  <img src="https://img.shields.io/badge/LoRA%2FQLoRA-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Model%20Context%20Protocol%20(MCP)-412991?style=flat-square" />
+  <img src="https://img.shields.io/badge/ReAct%20Agents-6E56CF?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAGAS-00A86B?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+</p>
+
+**ML & Deep Learning**
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-5C2D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/NLP-0A9396?style=flat-square" />
+  <img src="https://img.shields.io/badge/Reinforcement%20Learning-9D4EDD?style=flat-square" />
+</p>
+
+**Data & Backend**
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgvector%2FChromaDB%2FPinecone-4285F4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+</p>
+
+**Infra & Tools**
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20(Bedrock%2C%20EKS%2C%20ECR)-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keycloak%20(OIDC)-4D4D4D?style=flat-square" />
+  <img src="https://img.shields.io/badge/OAuth%202.0-000000?style=flat-square" />
 </p>
 
 ---
