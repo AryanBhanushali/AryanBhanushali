@@ -80,9 +80,9 @@
 
 ### 🚀 Featured Projects
 
-- **[SportsBrain](https://github.com/AryanBhanushali/Sportsbrain-MCP)** — MCP-powered football scouting agent: 3 FastMCP servers exposing 9 tools over 2,800+ players, LangGraph ReAct agent, evaluated with RAGAS (0.83 answer relevancy), deployed to AWS EKS.
-- **[Netflix Semantic Recommendation Engine](https://github.com/AryanBhanushali/Netflix-Semantic-Rec)** — Fine-tuned Llama-3.2-3B (QLoRA cross-encoder re-ranker) improving NDCG@10 ~4x; two-stage retrieval + re-ranking served via LangGraph + FastAPI.
-- **[Spotify Trend Detector](https://github.com/AryanBhanushali/Spotify-Trend-Detector)** — Data pipeline and analysis project for detecting trends in Spotify data.
+- **[SportsBrain](https://github.com/AryanBhanushali/Sportsbrain-MCP)** — MCP-powered football scouting platform with a LangGraph agent, 3 MCP servers, Redis cache, LangSmith observability, and a 163-question evaluation.
+- **[Netflix Semantic Recommendation Engine](https://github.com/AryanBhanushali/Netflix-Semantic-Rec)** — Semantic movie recommendation engine with a QLoRA fine-tuned Llama 3.2 3B, ChromaDB, Pinecone, and a LangGraph re-ranking agent.
+- **[Spotify Trend Detector](https://github.com/AryanBhanushali/Spotify-Trend-Detector)** — Real-time A&R intelligence pipeline that detects emerging Spotify artists using Kafka, MongoDB, LangGraph, and Ollama.
 - **Ledger** — A local-first meeting notes app focused on privacy and offline reliability.
 
 ---
